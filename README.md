@@ -2,6 +2,11 @@
 
 Welcome to the source code for my personal portfolio website, built to showcase my skills, projects, and experiences as a web developer.
 
+## Live portfolio
+
+- Current portfolio: [hanzala-portfolio.framer.website](https://hanzala-portfolio.framer.website/)
+- About Hanzala Khan: [hanzala-portfolio.framer.website/about](https://hanzala-portfolio.framer.website/about)
+
 ## Description
 
 This portfolio serves as a comprehensive platform to highlight my work, offering insights into my background, technical expertise, and professional journey. It's designed to be both informative and visually appealing, reflecting my passion for web development.
